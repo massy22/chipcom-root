@@ -1,0 +1,15 @@
+{
+  "name": "chipcom-root",
+  "compatibility_date": "2026-12-30",
+  "workers_dev": true,
+  "routes": [
+    {
+      "pattern": "chipcom.org/*",
+      "zone_name": "chipcom.org"
+    }
+  ],
+  "assets": {
+    "directory": "./public",
+    "html_handling": "auto-trailing-slash"
+  }
+}
